@@ -11,4 +11,4 @@ resources:
 images:
   - name: churn-api
     newName: ghcr.io/hedraababneh/ai381-lab3-mlops
-    newTag: 537ade6
+    newTag: this-tag-does-not-exist
