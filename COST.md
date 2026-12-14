@@ -30,6 +30,6 @@ Active price: $0.000024 per vCPU-s, $0.000003 per GiB-s.
 
 ## When each choice wins
 
-Container Apps wins for low or bursty traffic like this course project: it scales to zero, so an idle API costs almost nothing, and there are no nodes to patch.
-AKS wins when traffic is steady and high, or when we need the full Kubernetes toolbox we used in this lab (Argo CD, custom HPA metrics, Prometheus, several services sharing the same nodes), because a fixed node bill becomes cheaper per request.
-The break-even point is roughly when the API is busy most of the day: one always-on Container App (~$34) is still cheaper than the AKS cluster (~$88), so AKS only pays off with more replicas or several services on the same nodes.
+Container Apps wins for low or bursty traffic like this course project: it scales to zero, so an idle API costs almost nothing and there are no nodes to patch.
+AKS wins when traffic is steady and high, or when we need the full Kubernetes toolbox from this lab (Argo CD, HPA, Prometheus, several services on the same nodes).
+Break-even: one always-on Container App (~$34) is still cheaper than the AKS cluster (~$88), so AKS only pays off with more replicas or several services sharing the nodes.
